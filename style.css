@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
 body {
     background-color: #FFFEF6;
     display: flex;
@@ -34,11 +36,18 @@ main{
 
 h2{
     text-align: center;
-    color: rgb(34, 34, 34);
+    color: #A29582; 
+    font-family: "Cormorant Garamond", sans-serif;
 }
 
 p{
-    color: rgb(58, 58, 58);
+    color: #A29582; 
+    font-family: "Montserrat", sans-serif;
+}
+
+h3{
+     color: #A29582; 
+     font-family: "Cormorant Garamond", sans-serif;
 }
 
 footer{
